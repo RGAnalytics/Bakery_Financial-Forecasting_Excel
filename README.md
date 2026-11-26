@@ -37,7 +37,7 @@ The project involves building a five-year financial forecast (FY20E to FY24E) ba
 
 ## Files
 
-- **Model:** [GoldmanSachs_Forecasting.xlsx](1_excel/GoldmanSachs_Forecasting.xlsx)
+- **Model:** [GoldmanSachs Forecasting.xlsx](1_Excel_Output/GoldmanSachs%20Forecasting.xlsx)
 
 ## Learning Outcomes
 
